@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21 12:25",
+  "updated": "2026-11-29 10:30",
   "employee_of_the_month": {
     "name": "Mira",
     "role": "Firmware + Edge AI",
@@ -18,14 +18,32 @@
     "name": "Plant monitor v1 demo",
     "status": "Software ready, bench test next",
     "progress": 50,
-    "summary": "The software for the v1 demo is merged: sensor firmware, the phone app setup and the cloud data service. The first bench test with real hardware is next.",
+    "summary": "The software for the v1 demo is merged: sensor firmware, the phone app and the cloud data service. This week the app got a readable hourly history, premium charts and a screen to connect an AI assistant. The first bench test with real hardware is next.",
     "next": "Bench test of the v1 demo board, then a two-week test on a real plant.",
     "photo": "assets/project-v1-compact.jpg",
     "status_de": "Software fertig, Labortest als Nächstes",
-    "summary_de": "Die Software für den v1-Demonstrator ist zusammengeführt: Sensor-Firmware, App-Einrichtung und der Cloud-Datendienst. Der erste Labortest mit echter Hardware steht als Nächstes an.",
+    "summary_de": "Die Software für den v1-Demonstrator ist zusammengeführt: Sensor-Firmware, App und der Cloud-Datendienst. Diese Woche kamen eine lesbare Stundenansicht, Premium-Diagramme und eine Verbindung für einen KI-Assistenten dazu. Der erste Labortest mit echter Hardware steht als Nächstes an.",
     "next_de": "Labortest des v1-Demonstrators, danach ein zweiwöchiger Test an einer echten Pflanze."
   },
   "highlights": [
+    {
+      "title": "Connect an AI assistant",
+      "text": "Premium users can create and revoke a key to connect an AI assistant to their plants. The key service is live in the cloud project.",
+      "title_de": "KI-Assistent verbinden",
+      "text_de": "Premium-Nutzer können einen Schlüssel erstellen und widerrufen, um einen KI-Assistenten mit ihren Pflanzen zu verbinden. Der Schlüsseldienst läuft im Cloud-Projekt."
+    },
+    {
+      "title": "Premium charts for 30 and 90 days",
+      "text": "The premium dashboard shows 30-day and 90-day line charts. Days without readings are left as gaps, not filled in.",
+      "title_de": "Premium-Diagramme für 30 und 90 Tage",
+      "text_de": "Das Premium-Dashboard zeigt Liniendiagramme für 30 und 90 Tage. Tage ohne Messwerte bleiben als Lücke sichtbar und werden nicht aufgefüllt."
+    },
+    {
+      "title": "Readable hourly history",
+      "text": "The hourly table shows full dates and times. Hours without a reading say so, instead of showing unexplained dashes.",
+      "title_de": "Lesbare Stundenansicht",
+      "text_de": "Die Stundentabelle zeigt vollständige Datums- und Uhrzeitangaben. Stunden ohne Messwert werden ausdrücklich so gekennzeichnet, statt unerklärte Striche anzuzeigen."
+    },
     {
       "title": "Data copy before account delete",
       "text": "Before an account can be deleted, the app saves a complete copy of the user's plants and photos.",
