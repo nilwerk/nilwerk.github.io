@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 10:30",
+  "updated": "2026-11-29 13:00",
   "employee_of_the_month": {
     "name": "Mira",
     "role": "Firmware + Edge AI",
@@ -60,18 +60,18 @@
   "gallery": [],
   "counters": [
     {
-      "value": "138",
+      "value": "248",
       "label": "pull requests merged",
       "label_de": "Pull Requests zusammengeführt",
       "note": "",
       "note_de": ""
     },
     {
-      "value": "1,304",
+      "value": "1,398",
       "label": "team hours, human-equivalent",
       "label_de": "Team-Stunden, menschliches Äquivalent",
-      "note": "Planning value. Range 1,087 to 1,630 hours.",
-      "note_de": "Planungswert. Spanne 1.087 bis 1.630 Stunden."
+      "note": "Planning value. Range 1,165 to 1,748 hours.",
+      "note_de": "Planungswert. Spanne 1.165 bis 1.748 Stunden."
     },
     {
       "value": "4",
@@ -81,7 +81,7 @@
       "note_de": ""
     },
     {
-      "value": "354",
+      "value": "574",
       "label": "app tests passing",
       "label_de": "App-Tests bestanden",
       "note": "Test coverage not measured yet.",
